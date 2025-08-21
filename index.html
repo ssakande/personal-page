@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Souleymane • Personal Page</title>
+  <meta name="description" content="Personal page and portfolio of Souleymane, Information Management Officer & Data Analyst." />
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root{
+      --bg: #0b0c10;
+      --card: #111217;
+      --text: #e8eaed;
+      --muted: #a1a7b3;
+      --brand: #4f46e5;
+      --brand-2: #22d3ee;
+      --ring: rgba(79,70,229,0.35);
+      --shadow: 0 10px 25px rgba(0,0,0,.3);
+    }
+    @media (prefers-color-scheme: light) {
+      :root{
+        --bg:#fafafa; --card:#ffffff; --text:#1f2937; --muted:#6b7280; --ring: rgba(79,70,229,0.2);
+        --shadow: 0 10px 25px rgba(2,6,23,.08);
+      }
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;scroll-behavior:smooth}
+    body{font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji"; background:var(--bg); color:var(--text);}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1000px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;backdrop-filter:saturate(180%) blur(8px);background:color-mix(in oklab, var(--bg), transparent 15%);border-bottom:1px solid color-mix(in oklab, var(--muted), transparent 75%);z-index:10}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.3px}
+    .brand .dot{width:10px;height:10px;border-radius:999px;background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 0 0 3px var(--ring)}
+    .nav a.btn{padding:10px 14px;border:1px solid color-mix(in oklab, var(--muted), transparent 60%);border-radius:14px;transition:.2s;}
+    .nav a.btn:hover{transform:translateY(-1px);box-shadow:var(--shadow);}
+
+    .hero{padding:72px 24px 40px}
+    .hero-inner{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:center}
+    .card{background:var(--card);border:1px solid color-mix(in oklab, var(--muted), transparent 70%);border-radius:24px;padding:24px;box-shadow:var(--shadow)}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;border:1px solid color-mix(in oklab, var(--muted), transparent 60%);color:var(--muted);font-size:12px}
+    h1{font-size:clamp(28px,4vw,40px);margin:12px 0 8px}
+    .lead{font-size:clamp(16px,2.2vw,18px);color:var(--muted);line-height:1.6}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+    .btn-primary,.btn-ghost{padding:12px 16px;border-radius:14px;border:1px solid transparent;font-weight:600;display:inline-flex;align-items:center;gap:10px}
+    .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:white}
+    .btn-primary:focus-visible{outline:3px solid var(--ring)}
+    .btn-ghost{border-color:color-mix(in oklab, var(--muted), transparent 55%)}
+
+    section{padding:24px}
+    h2{font-size:clamp(20px,2.6vw,26px);margin:0 0 10px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .grid .card{min-height:140px}
+    .list{display:grid;gap:10px}
+    .list li{background:var(--card);border:1px solid color-mix(in oklab, var(--muted), transparent 70%);padding:14px;border-radius:16px}
+
+    footer{padding:32px 24px;color:var(--muted);border-top:1px solid color-mix(in oklab, var(--muted), transparent 75%)}
+    .social{display:flex;gap:14px;flex-wrap:wrap}
+
+    @media (max-width:900px){
+      .hero-inner{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header>
+    <div class="nav container">
+      <div class="brand"><span class="dot" aria-hidden="true"></span> Souleymane</div>
+      <nav aria-label="Primary">
+        <a class="btn" href="#about">About</a>
+        <a class="btn" href="#work">Work</a>
+        <a class="btn" href="#skills">Skills</a>
+        <a class="btn" href="#contact">Contact</a>
+        <!-- Resume download button in the nav -->
+        <a class="btn" href="resume.pdf" download aria-label="Download résumé">Résumé ▾</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero container">
+    <div class="hero-inner">
+      <div class="card">
+        <span class="pill" aria-label="Role">Information Management • Data Analysis</span>
+        <h1>Turning messy data into clear decisions.</h1>
+        <p class="lead">I build practical information products—dashboards, maps, data pipelines—that help teams act faster and with confidence. Public health, education, and humanitarian contexts are my home turf.</p>
+        <div class="cta">
+          <!-- Prominent resume download CTA -->
+          <a class="btn-primary" href="resume.pdf" download>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download Résumé
+          </a>
+          <a class="btn-ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="card" aria-label="Quick facts">
+        <h2 style="margin-top:0">Quick facts</h2>
+        <ul class="list" style="margin:0">
+          <li>10+ years across IM, M&E, and geospatial analysis.</li>
+          <li>Tools: R, Python, STATA, Power BI, DHIS2, KoBo.</li>
+          <li>Fluent in English & French.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container">
+    <div class="card">
+      <h2>About</h2>
+      <p>I work at the intersection of data engineering and decision support. My focus: getting reliable data from field to dashboard with minimal friction, then turning that into clean visuals and short, actionable briefs.</p>
+    </div>
+  </section>
+
+  <!-- Work / Projects -->
+  <section id="work" class="container">
+    <h2>Selected Work</h2>
+    <div class="grid">
+      <article class="card">
+        <h3 style="margin-top:0">Humanitarian Data Hub</h3>
+        <p>Open‑source web‑GIS for centralized, real‑time humanitarian data with filters and trend analysis.</p>
+        <a class="btn-ghost" href="#" aria-label="View project">View</a>
+      </article>
+      <article class="card">
+        <h3 style="margin-top:0">Health Surveillance Dashboards</h3>
+        <p>Automated pipelines from DHIS2/SQL to Power BI with scheduled refresh and QA checks.</p>
+        <a class="btn-ghost" href="#" aria-label="View project">View</a>
+      </article>
+      <article class="card">
+        <h3 style="margin-top:0">Education Access Mapping</h3>
+        <p>Geospatial analysis of access and risk layers to inform school reopening plans.</p>
+        <a class="btn-ghost" href="#" aria-label="View project">View</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="container">
+    <div class="card">
+      <h2>Skills</h2>
+      <div class="grid">
+        <div class="card">
+          <h3 style="margin-top:0">Data Engineering</h3>
+          <ul class="list">
+            <li>ETL pipelines (SQL, Python, R)</li>
+            <li>APIs & data ingestion</li>
+            <li>QA/QC frameworks</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Visualization</h3>
+          <ul class="list">
+            <li>Power BI & R (ggplot, Shiny)</li>
+            <li>Maps (Leaflet, QGIS)</li>
+            <li>Design systems & accessibility</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Domain</h3>
+          <ul class="list">
+            <li>Public health & education</li>
+            <li>Humanitarian IM & M&E</li>
+            <li>Capacity building</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container">
+    <div class="card">
+      <h2>Contact</h2>
+      <p>Best way to reach me: <strong>LinkedIn</strong> or <strong>email</strong>. I keep my inbox calm; I’ll reply as soon as I can.</p>
+      <div class="social">
+        <!-- Replace # with your actual links -->
+        <a class="btn" href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a class="btn" href="#" aria-label="GitHub">GitHub</a>
+        <a class="btn" href="mailto:you@example.com" aria-label="Email">Email</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="container">
+    <div>© <span id="y"></span> Souleymane. Built with clean HTML & CSS.</div>
+  </footer>
+
+  <script>
+    // Set current year
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+
+  <!--
+    🔧 How to wire up the résumé download:
+    1) Put your PDF file next to this HTML file and name it exactly: resume.pdf
+       (or change the two hrefs that point to "resume.pdf" above).
+    2) The `download` attribute prompts a file save dialog in most browsers.
+  -->
+</body>
+</html>
